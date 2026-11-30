@@ -1,0 +1,120 @@
+11-30 00:14:41.424   648   664 D MediaSessionService: The MediaKeyEventSessionChangedListener (android.os.BinderProxy@5589cce) is added by com.android.bluetooth
+11-30 00:14:41.860   648   678 D SystemServerTimingAsync: ssm.onUnlockedUser-0_com.android.server.media.MediaSessionService
+11-30 00:14:41.860   648   678 V SystemServerTimingAsync: ssm.onUnlockedUser-0_com.android.server.media.MediaSessionService took to complete: 0ms
+11-30 00:14:42.687  1572  1572 W MediaSessionCompat: Couldn't find a unique registered media button receiver in the given context.
+11-30 00:14:42.687   648  1396 I MediaSessionStack: addSession to bottom of stack | record: com.android.bluetooth/BluetoothMediaBrowserService/2 (userId=0)
+11-30 00:14:42.725   648  1045 D MediaSessionService: onSessionPlaybackStateChanged: record=com.android.bluetooth/BluetoothMediaBrowserService/2 (userId=0) playbackState=PlaybackState {state=ERROR(7), position=0, buffered position=0, speed=0.0, updated=48278, actions=0, custom actions=[], active item id=-1, error=Bluetooth audio disconnected}
+11-30 00:14:42.725  1572  1572 I BluetoothMediaBrowserService: Service set to com.android.bluetooth.avrcpcontroller.BluetoothMediaBrowserService@ed77e98
+11-30 00:14:42.750  1572  1572 I BluetoothMediaBrowserService: Browser Client Connection Request, client='com.android.bluetooth')
+11-30 00:14:42.750  1572  1572 I BluetoothMediaBrowserService: Browser Client Connection Request, client='com.android.bluetooth')
+11-30 00:14:42.777   648  1736 I MediaSessionStack: removeSession | record: com.android.bluetooth/BluetoothMediaBrowserService/2 (userId=0)
+11-30 00:14:42.780   648  1736 D MediaSessionService: destroySessionLocked: record=com.android.bluetooth/BluetoothMediaBrowserService/2 (userId=0)
+11-30 00:14:42.783  1572  1572 I BluetoothMediaBrowserService: Service set to null
+11-30 00:14:42.783  1572  1572 W MediaSessionCompat: Couldn't find a unique registered media button receiver in the given context.
+11-30 00:14:42.787   648  1404 I MediaSessionStack: addSession to bottom of stack | record: com.android.bluetooth/BluetoothMediaBrowserService/3 (userId=0)
+11-30 00:14:42.794   648  1045 I MediaSessionStack: addSession to bottom of stack | record: com.android.music/MediaPlaybackService/4 (userId=0)
+11-30 00:14:42.795   648  1045 D MediaSessionService: onSessionPlaybackStateChanged: record=com.android.music/MediaPlaybackService/4 (userId=0) playbackState=PlaybackState {state=NONE(0), position=0, buffered position=0, speed=0.0, updated=0, actions=516, custom actions=[], active item id=-1, error=null}
+11-30 00:14:42.800   648  1404 D MediaSessionService: onSessionPlaybackStateChanged: record=com.android.bluetooth/BluetoothMediaBrowserService/3 (userId=0) playbackState=PlaybackState {state=ERROR(7), position=0, buffered position=0, speed=0.0, updated=48348, actions=0, custom actions=[], active item id=-1, error=Bluetooth audio disconnected}
+11-30 00:14:42.802  1572  1572 I BluetoothMediaBrowserService: Service set to com.android.bluetooth.avrcpcontroller.BluetoothMediaBrowserService@46623f3
+11-30 00:14:42.824  1572  1572 I BluetoothMediaBrowserService: Browser Client Connection Request, client='com.android.bluetooth')
+11-30 00:14:42.825  1572  1572 W BluetoothMediaBrowserService: getContents(id=__ROOT__): AVRCP Controller Service not ready
+11-30 00:14:42.830  2036  2036 I MediaBrowserService: No root for client com.android.bluetooth from service android.service.media.MediaBrowserService$ServiceState
+11-30 00:14:42.830  2036  2036 I MediaBrowserService: No root for client com.android.bluetooth from service android.service.media.MediaBrowserService$ServiceState
+11-30 00:14:42.832  1572  1572 E MediaBrowser: onConnectFailed for ComponentInfo{com.android.music/com.android.music.MediaPlaybackService}
+11-30 00:14:42.833  1572  1572 E MediaBrowser: onConnectFailed for ComponentInfo{com.android.music/com.android.music.MediaPlaybackService}
+11-30 00:14:42.839  1572  1572 I BluetoothMediaBrowserService: Browser Client Connection Request, client='com.android.bluetooth')
+11-30 00:14:42.841  1572  1572 W BluetoothMediaBrowserService: getContents(id=__ROOT__): AVRCP Controller Service not ready
+11-30 00:14:42.851   648   718 I MediaSessionStack: removeSession | record: com.android.bluetooth/BluetoothMediaBrowserService/3 (userId=0)
+11-30 00:14:42.851   648   718 D MediaSessionService: destroySessionLocked: record=com.android.bluetooth/BluetoothMediaBrowserService/3 (userId=0)
+11-30 00:14:42.851  1572  1572 I BluetoothMediaBrowserService: Service set to null
+11-30 00:14:46.893   648  2217 D SystemServerTimingAsync: ssm.onCompletedEventUser-0_{|Unlocked|}_com.android.server.media.MediaSessionService
+11-30 00:14:46.893   648  2217 V SystemServerTimingAsync: ssm.onCompletedEventUser-0_{|Unlocked|}_com.android.server.media.MediaSessionService took to complete: 0ms
+11-30 00:18:32.826   648   671 D NativeLibraryHelper: Punching extracted elf file libmedia3ext.so on fs:61267
+11-30 00:18:33.557  2510  2510 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 00:18:33.559  2510  2510 I AndroidRuntime: Using default boot image
+11-30 00:18:33.559  2510  2510 I AndroidRuntime: Leaving lock profiling enabled
+11-30 00:18:33.645  2510  2510 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+11-30 00:18:35.378  2521  2536 I CARCHECK: seeded 3 downloads in /storage/emulated/0/Android/data/com.lagradost.cloudstream3.prerelease.debug/files/carcheck, account=0
+11-30 00:18:35.378  2521  2536 I CARCHECK: ===== 1: downloads + one half watched (expect Continue + Downloads)
+11-30 00:18:35.405  2521  2521 I ExoPlayerImpl: Init 1a26072 [AndroidXMedia3/1.9.3] [emu64x, Android SDK built for x86_64, unknown, 36]
+11-30 00:18:35.452  2521  2521 I MediaSessionImpl: Init aa1f058 [AndroidXMedia3/1.9.3] [emu64x, Android SDK built for x86_64, unknown, 36]
+11-30 00:18:35.462  2521  2521 I MediaSessionCompat: Couldn't find a unique registered media button receiver in the given context.
+11-30 00:18:35.467   648   664 I MediaSessionStack: addSession to bottom of stack | record: com.lagradost.cloudstream3.prerelease.debug/androidx.media3.session.id.cs3_car/5 (userId=0)
+11-30 00:18:35.478   648   664 D MediaSessionService: onSessionPlaybackStateChanged: record=com.lagradost.cloudstream3.prerelease.debug/androidx.media3.session.id.cs3_car/5 (userId=0) playbackState=PlaybackState {state=NONE(0), position=0, buffered position=0, speed=0.0, updated=281031, actions=7339653, custom actions=[], active item id=0, error=null}
+11-30 00:18:35.478   648   664 D MediaSessionService: onSessionActiveStateChanged: record=com.lagradost.cloudstream3.prerelease.debug/androidx.media3.session.id.cs3_car/5 (userId=0) playbackState=PlaybackState {state=NONE(0), position=0, buffered position=0, speed=0.0, updated=281031, actions=7339653, custom actions=[], active item id=0, error=null}
+11-30 00:18:35.484   648  1331 D MediaSessionService: onSessionPlaybackStateChanged: record=com.lagradost.cloudstream3.prerelease.debug/androidx.media3.session.id.cs3_car/5 (userId=0) playbackState=PlaybackState {state=NONE(0), position=0, buffered position=0, speed=0.0, updated=281038, actions=7339653, custom actions=[], active item id=0, error=null}
+11-30 00:18:35.495  2521  2521 I MediaController: Init 144459c [AndroidXMedia3/1.9.3] [emu64x, Android SDK built for x86_64, unknown, 36]
+11-30 00:18:35.501  2521  2521 I CarMediaService: Media browser com.lagradost.cloudstream3.prerelease.debug trusted=true allowed=true
+11-30 00:18:35.502   648   664 D MediaSessionService: onSessionPlaybackStateChanged: record=com.lagradost.cloudstream3.prerelease.debug/androidx.media3.session.id.cs3_car/5 (userId=0) playbackState=PlaybackState {state=NONE(0), position=0, buffered position=0, speed=0.0, updated=281055, actions=7339653, custom actions=[], active item id=0, error=null}
+11-30 00:18:35.511  2521  2521 I CarMediaService: Media browser com.lagradost.cloudstream3.prerelease.debug trusted=true allowed=true
+11-30 00:18:35.513  2521  2536 I CARCHECK: connected root=root
+11-30 00:18:35.535  2521  2536 I CARCHECK: ROOT has 2 children
+11-30 00:18:35.535  2521  2536 I CARCHECK:   TAB id=tab_continue title='Continue watching' sub='null' browsable=true playable=false icon=null
+11-30 00:18:35.541  2521  2536 I CARCHECK:     -> 1 items
+11-30 00:18:35.541  2521  2536 I CARCHECK:     ITEM id=dl:2002 title='S1:E2 · Episode 2' sub='Dexter' browsable=false playable=true icon=null
+11-30 00:18:35.541  2521  2536 I CARCHECK:   TAB id=tab_downloads title='Downloads' sub='null' browsable=true playable=false icon=null
+11-30 00:18:35.545  2521  2536 I CARCHECK:     -> 2 items
+11-30 00:18:35.545  2521  2536 I CARCHECK:     ITEM id=title:1001 title='Dexter' sub='null' browsable=true playable=false icon=null
+11-30 00:18:35.549  2521  2536 I CARCHECK:       SUB id=dl:2001 title='S1:E1 · Episode 1' sub='Dexter' browsable=false playable=true icon=null
+11-30 00:18:35.549  2521  2536 I CARCHECK:       SUB id=dl:2002 title='S1:E2 · Episode 2' sub='Dexter' browsable=false playable=true icon=null
+11-30 00:18:35.549  2521  2536 I CARCHECK:     ITEM id=dl:2003 title='The Odyssey' sub='The Odyssey' browsable=false playable=true icon=null
+11-30 00:18:35.551  2521  2521 I CarMediaService: Media browser com.lagradost.cloudstream3.prerelease.debug trusted=true allowed=true
+11-30 00:18:35.561   648   664 D MediaSessionService: onSessionPlaybackStateChanged: record=com.lagradost.cloudstream3.prerelease.debug/androidx.media3.session.id.cs3_car/5 (userId=0) playbackState=PlaybackState {state=NONE(0), position=0, buffered position=0, speed=0.0, updated=281115, actions=7339669, custom actions=[], active item id=0, error=null}
+11-30 00:18:35.563   648   664 D MediaSessionService: onSessionPlaybackStateChanged: record=com.lagradost.cloudstream3.prerelease.debug/androidx.media3.session.id.cs3_car/5 (userId=0) playbackState=PlaybackState {state=NONE(0), position=0, buffered position=0, speed=0.0, updated=281117, actions=7339669, custom actions=[], active item id=0, error=null}
+11-30 00:18:35.564   648   664 D MediaSessionService: onSessionPlaybackStateChanged: record=com.lagradost.cloudstream3.prerelease.debug/androidx.media3.session.id.cs3_car/5 (userId=0) playbackState=PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=281118, actions=7339669, custom actions=[], active item id=0, error=null}
+11-30 00:18:35.565   648   664 I MediaSessionStack: onPlaybackStateChanged - Pushing session to top | record: com.lagradost.cloudstream3.prerelease.debug/androidx.media3.session.id.cs3_car/5 (userId=0)
+11-30 00:18:35.565   648   664 D MediaSessionService: onSessionPlaybackStateChanged: record=com.lagradost.cloudstream3.prerelease.debug/androidx.media3.session.id.cs3_car/5 (userId=0) playbackState=PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=281119, actions=7339667, custom actions=[], active item id=0, error=null}
+11-30 00:18:35.574   648   664 W AS.HardeningEnforcer: AudioHardening focus request for req 1 would be ignored for com.lagradost.cloudstream3.prerelease.debug (10150), android.media.AudioManager@9277815androidx.media3.common.audio.AudioFocusManager$$ExternalSyntheticLambda0@1a2b72a, level: full
+11-30 00:18:35.574   648   664 I MediaFocusControl: requestAudioFocus() from uid/pid 10150/2521 AA=USAGE_MEDIA/CONTENT_TYPE_MOVIE clientId=android.media.AudioManager@9277815androidx.media3.common.audio.AudioFocusManager$$ExternalSyntheticLambda0@1a2b72a callingPack=com.lagradost.cloudstream3.prerelease.debug req=1 flags=0x0 sdk=36
+11-30 00:18:35.591   648   664 I ActivityManager: Background started FGS: Allowed [callingPackage: com.lagradost.cloudstream3.prerelease.debug; callingUid: 10150; uidState: FGS ; uidBFSL: [BFSL]; intent: Intent { xflg=0x4 cmp=com.lagradost.cloudstream3.prerelease.debug/com.lagradost.cloudstream3.services.CarMediaService }; code:ACTIVITY_STARTER; tempAllowListReason:<null>; allowWiu:52; targetSdkVersion:36; callerTargetSdkVersion:36; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+11-30 00:18:35.611  2521  2542 D nativeloader: Load /data/app/~~ZgEgedL3VS0tkPYesuscMw==/com.lagradost.cloudstream3.prerelease.debug-1xJ6lIYa2uw-hu7IJOfeLw==/lib/x86_64/libmedia3ext.so using class loader ns clns-9 (caller=/data/app/~~ZgEgedL3VS0tkPYesuscMw==/com.lagradost.cloudstream3.prerelease.debug-1xJ6lIYa2uw-hu7IJOfeLw==/base.apk!classes20.dex): ok
+11-30 00:18:35.646   648   664 D MediaSessionService: onSessionPlaybackStateChanged: record=com.lagradost.cloudstream3.prerelease.debug/androidx.media3.session.id.cs3_car/5 (userId=0) playbackState=PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=281200, actions=7339995, custom actions=[], active item id=0, error=null}
+11-30 00:18:35.653  2521  2542 I rerelease.debug: hiddenapi: Accessing hidden method Landroid/media/AudioTrack;->getLatency()I (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/media3/exoplayer/audio/AudioTrackPositionTracker; (domain=app) using reflection: allowed
+11-30 00:18:35.661   648   648 D MediaSessionService: Media button session is changed to com.lagradost.cloudstream3.prerelease.debug/androidx.media3.session.id.cs3_car/5 (userId=0)
+11-30 00:18:35.673   648  1331 D MediaSessionService: onSessionPlaybackStateChanged: record=com.lagradost.cloudstream3.prerelease.debug/androidx.media3.session.id.cs3_car/5 (userId=0) playbackState=PlaybackState {state=BUFFERING(6), position=19999, buffered position=19999, speed=0.0, updated=281227, actions=7339995, custom actions=[], active item id=0, error=null}
+11-30 00:18:35.673   648  1331 D MediaSessionService: onSessionPlaybackStateChanged: record=com.lagradost.cloudstream3.prerelease.debug/androidx.media3.session.id.cs3_car/5 (userId=0) playbackState=PlaybackState {state=BUFFERING(6), position=19999, buffered position=19999, speed=0.0, updated=281227, actions=7339995, custom actions=[], active item id=0, error=null}
+11-30 00:18:35.674   648  1331 D MediaSessionService: onSessionPlaybackStateChanged: record=com.lagradost.cloudstream3.prerelease.debug/androidx.media3.session.id.cs3_car/5 (userId=0) playbackState=PlaybackState {state=BUFFERING(6), position=19999, buffered position=19999, speed=0.0, updated=281228, actions=7339995, custom actions=[], active item id=0, error=null}
+11-30 00:18:35.677   648  1092 D MediaSessionService: onSessionPlaybackStateChanged: record=com.lagradost.cloudstream3.prerelease.debug/androidx.media3.session.id.cs3_car/5 (userId=0) playbackState=PlaybackState {state=BUFFERING(6), position=19999, buffered position=19999, speed=0.0, updated=281229, actions=7339995, custom actions=[], active item id=0, error=null}
+11-30 00:18:35.678   648  1092 D MediaSessionService: onSessionPlaybackStateChanged: record=com.lagradost.cloudstream3.prerelease.debug/androidx.media3.session.id.cs3_car/5 (userId=0) playbackState=PlaybackState {state=BUFFERING(6), position=19999, buffered position=19999, speed=0.0, updated=281232, actions=7339995, custom actions=[], active item id=0, error=null}
+11-30 00:18:35.682   648  1092 D MediaSessionService: onSessionPlaybackStateChanged: record=com.lagradost.cloudstream3.prerelease.debug/androidx.media3.session.id.cs3_car/5 (userId=0) playbackState=PlaybackState {state=PLAYING(3), position=19999, buffered position=20000, speed=1.0, updated=281235, actions=7339995, custom actions=[], active item id=0, error=null}
+11-30 00:18:35.683   648  1092 D MediaSessionService: onSessionPlaybackStateChanged: record=com.lagradost.cloudstream3.prerelease.debug/androidx.media3.session.id.cs3_car/5 (userId=0) playbackState=PlaybackState {state=PLAYING(3), position=20010, buffered position=20000, speed=1.0, updated=281237, actions=7339995, custom actions=[], active item id=0, error=null}
+11-30 00:18:35.687   648  1092 I MediaSessionService: tempAllowlistTargetPkgIfPossible callingPackage:com.android.bluetooth targetPackage:com.lagradost.cloudstream3.prerelease.debug reason:MediaSessionRecord:android.support.v4.media.session.command.GET_EXTRA_BINDER [WIU] [FGS]
+11-30 00:18:35.689   648  1092 D MediaSessionService: onSessionPlaybackStateChanged: record=com.lagradost.cloudstream3.prerelease.debug/androidx.media3.session.id.cs3_car/5 (userId=0) playbackState=PlaybackState {state=STOPPED(1), position=20010, buffered position=20000, speed=0.0, updated=281243, actions=7339997, custom actions=[], active item id=0, error=null}
+11-30 00:18:35.693   648  1270 D MediaSessionService: onSessionPlaybackStateChanged: record=com.lagradost.cloudstream3.prerelease.debug/androidx.media3.session.id.cs3_car/5 (userId=0) playbackState=PlaybackState {state=STOPPED(1), position=20010, buffered position=20000, speed=0.0, updated=281247, actions=7339997, custom actions=[], active item id=0, error=null}
+11-30 00:18:36.308   986  1175 D MediaResumeListener: Testing if we can connect to ComponentInfo{com.lagradost.cloudstream3.prerelease.debug/com.lagradost.cloudstream3.services.CarMediaService}
+11-30 00:18:36.318  2521  2521 I MediaBrowserService: No root for client com.android.systemui from service android.service.media.MediaBrowserService$ServiceState
+11-30 00:18:36.326   986  1175 E MediaBrowser: onConnectFailed for ComponentInfo{com.lagradost.cloudstream3.prerelease.debug/com.lagradost.cloudstream3.services.CarMediaService}
+11-30 00:18:36.326   986  1175 D ResumeMediaBrowser: Connection failed for ComponentInfo{com.lagradost.cloudstream3.prerelease.debug/com.lagradost.cloudstream3.services.CarMediaService}
+11-30 00:18:36.326   986  1175 E MediaResumeListener: Cannot resume with ComponentInfo{com.lagradost.cloudstream3.prerelease.debug/com.lagradost.cloudstream3.services.CarMediaService}
+11-30 00:18:38.551  2521  2536 I CARCHECK: PLAY dl:2002 state=1 position=20010 error='null'
+11-30 00:18:38.553   648  1331 I MediaFocusControl: abandonAudioFocus() from uid/pid 10150/2521 clientId=android.media.AudioManager@9277815androidx.media3.common.audio.AudioFocusManager$$ExternalSyntheticLambda0@1a2b72a callingPack=com.lagradost.cloudstream3.prerelease.debug
+11-30 00:18:38.555   648  1331 D MediaSessionService: onSessionPlaybackStateChanged: record=com.lagradost.cloudstream3.prerelease.debug/androidx.media3.session.id.cs3_car/5 (userId=0) playbackState=PlaybackState {state=NONE(0), position=20010, buffered position=20010, speed=0.0, updated=284108, actions=7339997, custom actions=[], active item id=0, error=null}
+11-30 00:18:39.552  2521  2536 I CARCHECK: ===== 2: nothing to resume (expect only Downloads)
+11-30 00:18:39.554  2521  2521 I CarMediaService: Media browser com.lagradost.cloudstream3.prerelease.debug trusted=true allowed=true
+11-30 00:18:39.554  2521  2536 I CARCHECK: connected root=root
+11-30 00:18:39.558  2521  2536 I CARCHECK: ROOT has 1 children
+11-30 00:18:39.558  2521  2536 I CARCHECK:   TAB id=tab_downloads title='Downloads' sub='null' browsable=true playable=false icon=null
+11-30 00:18:39.561  2521  2536 I CARCHECK:     -> 2 items
+11-30 00:18:39.561  2521  2536 I CARCHECK:     ITEM id=title:1001 title='Dexter' sub='null' browsable=true playable=false icon=null
+11-30 00:18:39.564  2521  2536 I CARCHECK:       SUB id=dl:2001 title='S1:E1 · Episode 1' sub='Dexter' browsable=false playable=true icon=null
+11-30 00:18:39.564  2521  2536 I CARCHECK:       SUB id=dl:2002 title='S1:E2 · Episode 2' sub='Dexter' browsable=false playable=true icon=null
+11-30 00:18:39.564  2521  2536 I CARCHECK:     ITEM id=dl:2003 title='The Odyssey' sub='The Odyssey' browsable=false playable=true icon=null
+11-30 00:18:40.064  2521  2536 I CARCHECK: ===== 3: no downloads (expect one hint item)
+11-30 00:18:40.066  2521  2521 I CarMediaService: Media browser com.lagradost.cloudstream3.prerelease.debug trusted=true allowed=true
+11-30 00:18:40.066  2521  2536 I CARCHECK: connected root=root
+11-30 00:18:40.068  2521  2544 W CarMediaService: Skipping download 2003: no file info or file missing
+11-30 00:18:40.068  2521  2544 W CarMediaService: Skipping download 2002: no file info or file missing
+11-30 00:18:40.068  2521  2544 W CarMediaService: Skipping download 2001: no file info or file missing
+11-30 00:18:40.069  2521  2536 I CARCHECK: ROOT has 1 children
+11-30 00:18:40.069  2521  2536 I CARCHECK:   TAB id=info_empty title='No downloads yet' sub='Download episodes or movies in CloudStream first' browsable=false playable=false icon=null
+11-30 00:18:40.570  2521  2536 I CARCHECK: RESULT done
+11-30 00:18:40.575  2510  2510 I AndroidRuntime: VM exiting with result code 0.
+11-30 00:18:40.604   648  1081 I MediaSessionStack: removeSession | record: com.lagradost.cloudstream3.prerelease.debug/androidx.media3.session.id.cs3_car/5 (userId=0)
+11-30 00:18:40.604   648  1081 D MediaSessionService: Media button session is changed to null
+11-30 00:18:40.604   648  1081 D MediaSessionService: destroySessionLocked: record=com.lagradost.cloudstream3.prerelease.debug/androidx.media3.session.id.cs3_car/5 (userId=0)
+11-30 00:18:40.615  1572  1572 E MediaControllerCompat: 	at android.support.v4.media.session.IMediaSession$Stub$Proxy.unregisterCallbackListener(IMediaSession.java:727)
+11-30 00:18:40.615  1572  1572 E MediaControllerCompat: 	at android.media.session.MediaSessionManager$SessionsChangedWrapper.callOnActiveSessionsChangedListener(MediaSessionManager.java:1287)
+11-30 00:18:40.615  1572  1572 E MediaControllerCompat: 	at android.media.session.MediaSessionManager$SessionsChangedWrapper.-$$Nest$mcallOnActiveSessionsChangedListener(Unknown Source:0)
+11-30 00:18:40.615  1572  1572 E MediaControllerCompat: 	at android.media.session.MediaSessionManager$SessionsChangedWrapper$1.lambda$onActiveSessionsChanged$0(MediaSessionManager.java:1272)
+11-30 00:18:40.615  1572  1572 E MediaControllerCompat: 	at android.media.session.MediaSessionManager$SessionsChangedWrapper$1.$r8$lambda$v-zQmMXFQ9fkWva-bGATn7CMvwg(Unknown Source:0)
+11-30 00:18:40.615  1572  1572 E MediaControllerCompat: 	at android.media.session.MediaSessionManager$SessionsChangedWrapper$1$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
