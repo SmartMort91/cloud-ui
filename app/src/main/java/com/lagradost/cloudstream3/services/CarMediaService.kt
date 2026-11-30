@@ -298,22 +298,28 @@ class CarMediaService : MediaLibraryService() {
         )
     }
 
-    /** One finished download, null if it is missing or still downloading */
+    /** One downloaded episode or movie, null if its file is missing */
     private fun loadEntry(episodeId: Int): Entry? {
-        val episode = getKey<DownloadObjects.DownloadEpisodeCached>(
-            DOWNLOAD_EPISODE_CACHE,
-            episodeId.toString()
-        ) ?: return null
-        return toFinishedEntry(episode, loadHeader(episode.parentId))
+        // Episode caches are stored as download_episode_cache/<parentId>/<episodeId>, so look
+        // through all of them instead of guessing the parent
+        return loadDownloads().firstOrNull { it.episode.id == episodeId }
     }
 
     private fun toFinishedEntry(
         episode: DownloadObjects.DownloadEpisodeCached,
         header: DownloadObjects.DownloadHeaderCached?
     ): Entry? {
-        val file = getDownloadFileInfo(this, episode.id) ?: return null
-        // Same rule as the download button uses for "done", with some padding
-        if (file.fileLength <= 1024L || file.fileLength + 1024L < file.totalBytes) return null
+        val file = getDownloadFileInfo(this, episode.id)
+        if (file == null) {
+            Log.w(TAG, "Skipping download ${episode.id}: no file info or file missing")
+            return null
+        }
+        // Same rule as the Downloads page: any real file counts. The page never compares the size
+        // with totalBytes, which is only an estimate (HLS in particular) and was hiding every download.
+        if (file.fileLength <= 1024L) {
+            Log.w(TAG, "Skipping download ${episode.id}: file is only ${file.fileLength} bytes")
+            return null
+        }
         return Entry(episode, header, file.path)
     }
 
