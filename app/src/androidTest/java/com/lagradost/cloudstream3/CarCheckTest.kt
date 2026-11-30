@@ -67,7 +67,7 @@ class CarCheckTest {
                 DownloadObjects.DownloadHeaderCached("test", "u", it.type, it.name, null, now, it.header)
             )
             ctx.setKey(
-                DOWNLOAD_EPISODE_CACHE, it.ep.toString(),
+                "$DOWNLOAD_EPISODE_CACHE/${it.header}", it.ep.toString(),
                 DownloadObjects.DownloadEpisodeCached(
                     if (it.epNo > 0) "Episode ${it.epNo}" else null, null, it.epNo, it.season, it.header, null, null, now, it.ep
                 )
@@ -76,7 +76,7 @@ class CarCheckTest {
             wav(file, 20)
             ctx.setKey(
                 VideoDownloadManager.KEY_DOWNLOAD_INFO, it.ep.toString(),
-                DownloadObjects.DownloadedFileInfo(file.length(), "rel", file.name, null, base.absolutePath)
+                DownloadObjects.DownloadedFileInfo(file.length() * 3, "rel", file.name, null, base.absolutePath)
             )
         }
         // Episode 2002 is half watched, so it should be in "Continue watching"
